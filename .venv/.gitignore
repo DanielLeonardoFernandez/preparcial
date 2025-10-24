@@ -1,0 +1,10 @@
+# created by virtualenv automatically
+__pycache__/
+*.pyc
+*.db
+.sig*
+.env
+.venv/
+.env/
+*.sqlite3
+
